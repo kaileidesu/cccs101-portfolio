@@ -342,3 +342,9 @@ aside a {
         transform: none !important;
     }
 }
+
+/* For the link to be readable*/
+main a, .card a {
+    color: #c4b5fd !important;
+    text-decoration: underline;
+}
