@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Kyrelle's E-Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">Kyrelle's Portfolio</a>
+        </div>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+                <li><a href="domains.html">Domains</a></li>
+                <li><a href="reflections.html">Reflections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container">
+        <section class="hero-section">
+            <h1>Laboratory Projects</h1>
+            <p class="subtitle">Curated artifacts from CCCS 101: Introduction to Computing</p>
+        </section>
+
+        <section id="computational-thinking" class="project-group">
+            <h2>Computational Thinking</h2>
+            <div class="cards-grid">
+                <article class="card">
+                    <h3>Payroll Computation Flowchart</h3>
+                    <p class="artifact-meta">Source: Lab 2 | Type: Diagram | Skills: Logic, Flowcharting</p>
+                    <!-- Image removed to prevent broken link -->
+                    <p><strong>What I did:</strong> Created an ISO-standard flowchart to compute gross pay, deductions, and net pay.</p>
+                    <p><strong>What I learned:</strong> Visualizing logic prevents errors before writing code.</p>
+                </article>
+                <article class="card">
+                    <h3>ATM Withdrawal Algorithm</h3>
+                    <p class="artifact-meta">Source: Lab 3 | Type: Pseudocode | Skills: Algorithms</p>
+                    <pre><code>BEGIN Withdrawal
+  INPUT pin, amount
+  IF pin == valid AND balance &gt;= amount
+    DISPENSE cash
+    UPDATE balance
+  ELSE
+    SHOW error
+  END IF
+END Withdrawal</code></pre>
+                    <p><strong>What I did:</strong> Wrote pseudocode for an ATM withdrawal process.</p>
+                    <p><strong>What I learned:</strong> I learned how to handle validation and errors logically.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="systems-cli" class="project-group">
+            <h2>Computer Systems &amp; CLI</h2>
+            <div class="cards-grid">
+                <article class="card">
+                    <h3>Number Systems Worksheet</h3>
+                    <p class="artifact-meta">Source: Lab 1 | Type: Exercise | Skills: Data Representation</p>
+                    <p><strong>What I did:</strong> Completed conversions between binary, decimal, and hexadecimal.</p>
+                    <p><strong>What I learned:</strong> How computers store data at the lowest level.</p>
+                </article>
+                <article class="card">
+                    <h3>Linux File Management Log</h3>
+                    <p class="artifact-meta">Source: Lab 4 | Type: Terminal Log | Skills: CLI</p>
+                    <p><strong>What I did:</strong> Used commands like mkdir, cd, and cp to build a directory tree.</p>
+                    <p><strong>What I learned:</strong> The command line is faster than GUI for file management.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="networking-security" class="project-group">
+            <h2>Networks &amp; Security</h2>
+            <div class="cards-grid">
+                <article class="card">
+                    <h3>DNS Resolution Trace</h3>
+                    <p class="artifact-meta">Source: Lab 5 | Type: Research | Skills: Networking</p>
+                    <p><strong>What I did:</strong> Documented how a browser resolves a domain name through DNS servers.</p>
+                    <p><strong>What I learned:</strong> The internet relies on a massive, hierarchical lookup system.</p>
+                </article>
+                <article class="card">
+                    <h3>Home Network Security Audit</h3>
+                    <p class="artifact-meta">Source: Lab 6 | Type: Audit | Skills: Security</p>
+                    <p><strong>What I did:</strong> Applied the CIA triad to analyze a home Wi-Fi network's security.</p>
+                    <p><strong>What I learned:</strong> Simple steps like changing default passwords prevent major breaches.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Kyrelle Marlei G. Prades | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+        <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+    </footer>
+</body>
+</html>

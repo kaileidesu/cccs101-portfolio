@@ -1,0 +1,323 @@
+/* ==========================================================================
+   CCCS 101: CORE DESIGN SYSTEM & STYLESHEET
+   Author: Tiffany Lyn O. Pandes, MSc.
+   ========================================================================== */
+
+/* 1. Universal Box-Sizing & Margin Reset */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Global Document Typography & Colors */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #1e293b;
+    background-color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 3. Header & Navigation (Flexbox) */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 2rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.logo a {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1e3a8a;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: #475569;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+    color: #1e3a8a;
+}
+
+.nav-links a.active {
+    color: #1e3a8a;
+    border-bottom: 2px solid #1e3a8a;
+    padding-bottom: 0.25rem;
+}
+
+/* 4. Main Container & Layout */
+.container {
+    flex: 1;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem;
+    width: 100%;
+}
+
+.hero-section {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 2.25rem;
+    color: #0f172a;
+    margin-bottom: 0.75rem;
+}
+
+.subtitle {
+    font-size: 1.125rem;
+    color: #64748b;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+/* 5. Flexbox Grid Cards */
+.cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: space-between;
+}
+
+.card {
+    flex: 1 1 calc(33.333% - 1.5rem);
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+    font-size: 1.25rem;
+    color: #1e3a8a;
+    margin-bottom: 0.75rem;
+}
+
+.card p {
+    color: #475569;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.btn {
+    display: inline-block;
+    color: #1e3a8a;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.btn:hover {
+    text-decoration: underline;
+}
+
+/* 6. Section Headings and Project Page Sections (targets of the #anchor links on the home page) */
+.project-group {
+    margin-bottom: 2.5rem;
+}
+
+.section-title,
+.project-group > h2 {
+    font-size: 1.5rem;
+    color: #0f172a;
+    margin-bottom: 1rem;
+}
+
+/* Project cards have no bottom link, so keep their content at the top.
+   (.card uses space-between to pin the home page "Explore" links to the bottom,
+   which would push short text to the bottom of a stretched project card.) */
+.project-group .card {
+    justify-content: flex-start;
+}
+
+/* 7. Semantic Footer */
+.site-footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 2rem 1.5rem;
+    font-size: 0.875rem;
+    margin-top: auto;
+}
+
+.site-footer p + p {
+    margin-top: 0.5rem;
+}
+
+/* 8. Mobile Viewport Media Query */
+@media (max-width: 768px) {
+    .site-header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;            /* links drop to a new row if you add more pages later */
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .card {
+        flex: 1 1 100%;
+    }
+}
+
+/* ========================================= */
+/* FINAL PROJECT ADDITIONS (Parts A-F)       */
+/* ========================================= */
+
+:root {
+    --primary-color: #1e3a8a;
+    --radius: 8px;
+}
+
+/* Skip Link (A3 & E4) */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: var(--primary-color);
+    color: #ffffff;
+    padding: 8px;
+    z-index: 100;
+    text-decoration: none;
+}
+.skip-link:focus {
+    top: 0;
+}
+
+/* Accessibility Focus (E4) */
+a:focus-visible, button:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Artifact Cards (B1-B5 & E3) */
+.artifact-meta {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+figure {
+    margin: 1rem 0;
+    background: #f1f5f9;
+    padding: 1rem;
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+figcaption {
+    font-size: 0.85rem;
+    color: #475569;
+    margin-top: 0.5rem;
+}
+
+pre {
+    background: #1e293b;
+    color: #f8fafc;
+    padding: 1rem;
+    border-radius: var(--radius);
+    overflow-x: auto;
+    margin: 1rem 0;
+}
+
+code {
+    font-family: monospace;
+}
+
+/* Tables (C3 & E3) */
+.table-container {
+    overflow-x: auto;
+    margin-bottom: 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+caption {
+    font-weight: bold;
+    text-align: left;
+    padding-bottom: 0.5rem;
+    color: #0f172a;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 0.75rem;
+    text-align: left;
+}
+
+th {
+    background-color: #f8fafc;
+    color: #1e3a8a;
+}
+
+/* Reflections (D3 & E3) */
+.reflection {
+    background: #ffffff;
+    border-left: 4px solid var(--primary-color);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Aside (C5 & D4) */
+aside {
+    background: #e2e8f0;
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    margin-top: 2rem;
+}
+
+aside ul {
+    padding-left: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+/* Reduced Motion (E5) */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        transform: none !important;
+    }
+}
