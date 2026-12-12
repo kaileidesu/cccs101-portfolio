@@ -15,8 +15,8 @@ body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
-    color: var(#9facc6);
-    background-color: var(#16181d);
+    color: #9facc6;
+    background-color: #16181d;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
