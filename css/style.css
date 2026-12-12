@@ -1,6 +1,6 @@
 /* ==========================================================================
-   CCCS 101: CORE DESIGN SYSTEM & STYLESHEET
-   Author: Tiffany Lyn O. Pandes, MSc.
+   CCCS 101: CORE DESIGN SYSTEM & STYLESHEET (MIDNIGHT THEME)
+   Author: Tiffany Lyn O. Pandes, MSc. (Edited by Kyrelle Prades)
    ========================================================================== */
 
 /* 1. Universal Box-Sizing & Margin Reset */
@@ -15,8 +15,8 @@ body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
-    color: #9facc6;
-    background-color: #16181d;
+    color: #c1c2c5;
+    background-color: #1a1b1e;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -28,14 +28,14 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 1.25rem 2rem;
-    background-color: #1c1f26;
-    border-bottom: 1px solid #8d74b1;
+    background-color: #25262b;
+    border-bottom: 1px solid #373a40;
 }
 
 .logo a {
     font-size: 1.25rem;
     font-weight: 700;
-    color: #1e3a8a;
+    color: #ffffff;
     text-decoration: none;
 }
 
@@ -46,7 +46,7 @@ body {
 }
 
 .nav-links a {
-    color: #475569;
+    color: #c1c2c5;
     text-decoration: none;
     font-weight: 500;
     transition: color 0.2s ease;
@@ -54,12 +54,12 @@ body {
 
 .nav-links a:hover,
 .nav-links a:focus {
-    color: #1e3a8a;
+    color: #5c7cfa;
 }
 
 .nav-links a.active {
-    color: #1e3a8a;
-    border-bottom: 2px solid #1e3a8a;
+    color: #5c7cfa;
+    border-bottom: 2px solid #5c7cfa;
     padding-bottom: 0.25rem;
 }
 
@@ -79,13 +79,13 @@ body {
 
 .hero-section h1 {
     font-size: 2.25rem;
-    color: #0f172a;
+    color: #ffffff;
     margin-bottom: 0.75rem;
 }
 
 .subtitle {
     font-size: 1.125rem;
-    color: #64748b;
+    color: #909296;
     margin-bottom: 1rem;
     font-weight: 500;
 }
@@ -100,8 +100,8 @@ body {
 
 .card {
     flex: 1 1 calc(33.333% - 1.5rem);
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
+    background-color: #25262b;
+    border: 1px solid #373a40;
     border-radius: 8px;
     padding: 1.75rem;
     display: flex;
@@ -112,24 +112,24 @@ body {
 
 .card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
 }
 
 .card h3 {
     font-size: 1.25rem;
-    color: #1e3a8a;
+    color: #5c7cfa;
     margin-bottom: 0.75rem;
 }
 
 .card p {
-    color: #475569;
+    color: #c1c2c5;
     margin-bottom: 1.5rem;
     font-size: 0.95rem;
 }
 
 .btn {
     display: inline-block;
-    color: #1e3a8a;
+    color: #5c7cfa;
     text-decoration: none;
     font-weight: 600;
     font-size: 0.9rem;
@@ -139,7 +139,7 @@ body {
     text-decoration: underline;
 }
 
-/* 6. Section Headings and Project Page Sections (targets of the #anchor links on the home page) */
+/* 6. Section Headings and Project Page Sections */
 .project-group {
     margin-bottom: 2.5rem;
 }
@@ -147,25 +147,23 @@ body {
 .section-title,
 .project-group > h2 {
     font-size: 1.5rem;
-    color: #0f172a;
+    color: #ffffff;
     margin-bottom: 1rem;
 }
 
-/* Project cards have no bottom link, so keep their content at the top.
-   (.card uses space-between to pin the home page "Explore" links to the bottom,
-   which would push short text to the bottom of a stretched project card.) */
 .project-group .card {
     justify-content: flex-start;
 }
 
 /* 7. Semantic Footer */
 .site-footer {
-    background-color: #0f172a;
-    color: #94a3b8;
+    background-color: #25262b;
+    color: #909296;
     text-align: center;
     padding: 2rem 1.5rem;
     font-size: 0.875rem;
     margin-top: auto;
+    border-top: 1px solid #373a40;
 }
 
 .site-footer p + p {
@@ -180,7 +178,7 @@ body {
     }
 
     .nav-links {
-        flex-wrap: wrap;            /* links drop to a new row if you add more pages later */
+        flex-wrap: wrap;
         justify-content: center;
         gap: 1rem;
     }
@@ -228,17 +226,18 @@ a:focus-visible, button:focus-visible {
 /* Artifact Cards (B1-B5 & E3) */
 .artifact-meta {
     font-size: 0.85rem;
-    color: #64748b;
+    color: #909296;
     margin-bottom: 1rem;
     font-style: italic;
 }
 
 figure {
     margin: 1rem 0;
-    background: #f1f5f9;
+    background: #1a1b1e;
     padding: 1rem;
     border-radius: var(--radius);
     text-align: center;
+    border: 1px solid #373a40;
 }
 
 figure img {
@@ -249,21 +248,22 @@ figure img {
 
 figcaption {
     font-size: 0.85rem;
-    color: #475569;
+    color: #909296;
     margin-top: 0.5rem;
 }
 
 pre {
-    background: #1e293b;
-    color: #f8fafc;
+    background: #141517;
+    color: #c1c2c5;
     padding: 1rem;
     border-radius: var(--radius);
     overflow-x: auto;
     margin: 1rem 0;
+    border: 1px solid #373a40;
 }
 
 code {
-    font-family: monospace;
+    font-family: Consolas, "Courier New", monospace;
 }
 
 /* Tables (C3 & E3) */
@@ -275,48 +275,63 @@ code {
 table {
     width: 100%;
     border-collapse: collapse;
-    background: #ffffff;
+    background: #25262b;
 }
 
 caption {
     font-weight: bold;
     text-align: left;
     padding-bottom: 0.5rem;
-    color: #0f172a;
+    color: #ffffff;
 }
 
 th, td {
-    border: 1px solid #cbd5e1;
+    border: 1px solid #373a40;
     padding: 0.75rem;
     text-align: left;
 }
 
 th {
-    background-color: #f8fafc;
-    color: #1e3a8a;
+    background-color: #1a1b1e;
+    color: #5c7cfa;
 }
 
 /* Reflections (D3 & E3) */
 .reflection {
-    background: #ffffff;
+    background: #25262b;
     border-left: 4px solid var(--primary-color);
     padding: 1.5rem;
     margin-bottom: 1.5rem;
     border-radius: 0 var(--radius) var(--radius) 0;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.reflection h3 {
+    color: #ffffff;
+    margin-bottom: 1rem;
 }
 
 /* Aside (C5 & D4) */
 aside {
-    background: #e2e8f0;
+    background: #25262b;
     padding: 1.5rem;
     border-radius: var(--radius);
     margin-top: 2rem;
+    border: 1px solid #373a40;
+}
+
+aside h2 {
+    color: #ffffff;
+    margin-bottom: 0.5rem;
 }
 
 aside ul {
     padding-left: 1.5rem;
     margin-top: 0.5rem;
+}
+
+aside a {
+    color: #5c7cfa;
 }
 
 /* Reduced Motion (E5) */
