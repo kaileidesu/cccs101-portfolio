@@ -348,3 +348,13 @@ main a, .card a {
     color: #c4b5fd !important;
     text-decoration: underline;
 }
+
+/* Profile Picture */
+.profile-pic {
+    width: 200px;          /* The size of the circle */
+    height: 200px;         /* Must match width to be a perfect circle */
+    border-radius: 50%;    /* This makes it round! */
+    object-fit: cover;     /* This crops the image perfectly so it doesn't stretch */
+    border: 4px solid #c4b5fd; /* Adds a nice purple border */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3); /* Adds a nice shadow */
+}
