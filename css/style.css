@@ -1,6 +1,6 @@
 /* ==========================================================================
    CCCS 101: CORE DESIGN SYSTEM & STYLESHEET (MIDNIGHT THEME)
-   Author: Tiffany Lyn O. Pandes, MSc. (Edited by Kyrelle Prades)
+   Author: Tiffany Lyn O. Pandes, MSc.
    ========================================================================== */
 
 /* 1. Universal Box-Sizing & Margin Reset */
@@ -15,8 +15,8 @@ body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
-    color: #c1c2c5;
-    background-color: #1a1b1e;
+    color: #e2e8f0; /* Light text for readability */
+    background-color: #16181d; /* Dark background */
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -28,14 +28,14 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 1.25rem 2rem;
-    background-color: #25262b;
+    background-color: #1c1f26;
     border-bottom: 1px solid #373a40;
 }
 
 .logo a {
     font-size: 1.25rem;
     font-weight: 700;
-    color: #ffffff;
+    color: #c4b5fd; /* Light purple */
     text-decoration: none;
 }
 
@@ -46,7 +46,7 @@ body {
 }
 
 .nav-links a {
-    color: #c1c2c5;
+    color: #94a3b8;
     text-decoration: none;
     font-weight: 500;
     transition: color 0.2s ease;
@@ -54,12 +54,12 @@ body {
 
 .nav-links a:hover,
 .nav-links a:focus {
-    color: #5c7cfa;
+    color: #c4b5fd;
 }
 
 .nav-links a.active {
-    color: #5c7cfa;
-    border-bottom: 2px solid #5c7cfa;
+    color: #c4b5fd;
+    border-bottom: 2px solid #c4b5fd;
     padding-bottom: 0.25rem;
 }
 
@@ -79,13 +79,13 @@ body {
 
 .hero-section h1 {
     font-size: 2.25rem;
-    color: #ffffff;
+    color: #c4b5fd; /* Light purple */
     margin-bottom: 0.75rem;
 }
 
 .subtitle {
     font-size: 1.125rem;
-    color: #909296;
+    color: #94a3b8;
     margin-bottom: 1rem;
     font-weight: 500;
 }
@@ -100,7 +100,7 @@ body {
 
 .card {
     flex: 1 1 calc(33.333% - 1.5rem);
-    background-color: #25262b;
+    background-color: #1c1f26; /* Dark card background */
     border: 1px solid #373a40;
     border-radius: 8px;
     padding: 1.75rem;
@@ -112,24 +112,24 @@ body {
 
 .card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
 }
 
 .card h3 {
     font-size: 1.25rem;
-    color: #5c7cfa;
+    color: #c4b5fd; /* Light purple */
     margin-bottom: 0.75rem;
 }
 
 .card p {
-    color: #c1c2c5;
+    color: #e2e8f0;
     margin-bottom: 1.5rem;
     font-size: 0.95rem;
 }
 
 .btn {
     display: inline-block;
-    color: #5c7cfa;
+    color: #c4b5fd;
     text-decoration: none;
     font-weight: 600;
     font-size: 0.9rem;
@@ -139,7 +139,7 @@ body {
     text-decoration: underline;
 }
 
-/* 6. Section Headings and Project Page Sections */
+/* 6. Section Headings */
 .project-group {
     margin-bottom: 2.5rem;
 }
@@ -147,7 +147,7 @@ body {
 .section-title,
 .project-group > h2 {
     font-size: 1.5rem;
-    color: #ffffff;
+    color: #c4b5fd; /* Light purple */
     margin-bottom: 1rem;
 }
 
@@ -157,8 +157,8 @@ body {
 
 /* 7. Semantic Footer */
 .site-footer {
-    background-color: #25262b;
-    color: #909296;
+    background-color: #1c1f26;
+    color: #94a3b8;
     text-align: center;
     padding: 2rem 1.5rem;
     font-size: 0.875rem;
@@ -193,51 +193,52 @@ body {
 /* ========================================= */
 
 :root {
-    --bg-color: #1a1b1e;
-    --surface-color: #25262b;
-    --text-color: #c1c2c5;
-    --heading-color: #ffffff;
-    --primary-color: #5c7cfa;
+    --bg-color: #16181d;
+    --surface-color: #1c1f26;
+    --text-color: #e2e8f0;
+    --heading-color: #c4b5fd;
+    --primary-color: #c4b5fd;
     --border-color: #373a40;
     --radius: 12px;
 }
 
-/* Skip Link (A3 & E4) */
+/* Skip Link */
 .skip-link {
     position: absolute;
     top: -40px;
     left: 0;
     background: var(--primary-color);
-    color: #ffffff;
+    color: #16181d;
     padding: 8px;
     z-index: 100;
     text-decoration: none;
+    font-weight: bold;
 }
 .skip-link:focus {
     top: 0;
 }
 
-/* Accessibility Focus (E4) */
+/* Accessibility Focus */
 a:focus-visible, button:focus-visible {
     outline: 3px solid var(--primary-color);
     outline-offset: 2px;
 }
 
-/* Artifact Cards (B1-B5 & E3) */
+/* Artifact Cards */
 .artifact-meta {
     font-size: 0.85rem;
-    color: #909296;
+    color: #94a3b8;
     margin-bottom: 1rem;
     font-style: italic;
 }
 
 figure {
     margin: 1rem 0;
-    background: #1a1b1e;
+    background: #16181d;
     padding: 1rem;
     border-radius: var(--radius);
     text-align: center;
-    border: 1px solid #373a40;
+    border: 1px solid var(--border-color);
 }
 
 figure img {
@@ -248,25 +249,25 @@ figure img {
 
 figcaption {
     font-size: 0.85rem;
-    color: #909296;
+    color: #94a3b8;
     margin-top: 0.5rem;
 }
 
 pre {
-    background: #141517;
-    color: #c1c2c5;
+    background: #0f1115;
+    color: #e2e8f0;
     padding: 1rem;
     border-radius: var(--radius);
     overflow-x: auto;
     margin: 1rem 0;
-    border: 1px solid #373a40;
+    border: 1px solid var(--border-color);
 }
 
 code {
     font-family: Consolas, "Courier New", monospace;
 }
 
-/* Tables (C3 & E3) */
+/* Tables */
 .table-container {
     overflow-x: auto;
     margin-bottom: 1.5rem;
@@ -275,53 +276,53 @@ code {
 table {
     width: 100%;
     border-collapse: collapse;
-    background: #25262b;
+    background: var(--surface-color);
 }
 
 caption {
     font-weight: bold;
     text-align: left;
     padding-bottom: 0.5rem;
-    color: #ffffff;
+    color: var(--heading-color);
 }
 
 th, td {
-    border: 1px solid #373a40;
+    border: 1px solid var(--border-color);
     padding: 0.75rem;
     text-align: left;
+    color: var(--text-color);
 }
 
 th {
-    background-color: #1a1b1e;
-    color: #5c7cfa;
+    background-color: #0f1115;
+    color: var(--heading-color);
 }
 
-/* Reflections (D3 & E3) */
+/* Reflections */
 .reflection {
-    background: #25262b;
+    background: var(--surface-color);
     border-left: 4px solid var(--primary-color);
     padding: 1.5rem;
     margin-bottom: 1.5rem;
     border-radius: 0 var(--radius) var(--radius) 0;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 }
 
 .reflection h3 {
-    color: #ffffff;
+    color: var(--heading-color);
     margin-bottom: 1rem;
 }
 
-/* Aside (C5 & D4) */
+/* Aside */
 aside {
-    background: #25262b;
+    background: var(--surface-color);
     padding: 1.5rem;
     border-radius: var(--radius);
     margin-top: 2rem;
-    border: 1px solid #373a40;
+    border: 1px solid var(--border-color);
 }
 
 aside h2 {
-    color: #ffffff;
+    color: var(--heading-color);
     margin-bottom: 0.5rem;
 }
 
@@ -331,10 +332,10 @@ aside ul {
 }
 
 aside a {
-    color: #5c7cfa;
+    color: var(--primary-color);
 }
 
-/* Reduced Motion (E5) */
+/* Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
     * {
         transition: none !important;
